@@ -10,7 +10,7 @@ Tutto resta sul tuo computer: non serve registrarsi e non c'è pubblicità.
 
 ## Scaricare
 
-**[Scarica l'ultima versione (2.5.0)](https://github.com/ZOID84/ZOIDownloader/releases/latest)**: nella pagina, sotto *Assets*, clicca `ZOIDownloader-Setup-2.5.0.exe`.
+**[Scarica l'ultima versione (2.5.1)](https://github.com/ZOID84/ZOIDownloader/releases/latest)**: nella pagina, sotto *Assets*, clicca `ZOIDownloader-Setup-2.5.1.exe`.
 
 Chi ha già ZOIDownloader 2.5 o successivo riceve gli aggiornamenti da solo: l'avviso compare nella finestra e nel popup dell'estensione.
 
@@ -28,7 +28,7 @@ Scarica solo contenuti che hai il diritto di salvare e rispetta il diritto d'aut
 
 ## Novità delle versioni
 
-### 2.5 (2.5.0)
+### 2.5 (2.5.0 – 2.5.1)
 
 - Aggiornamenti automatici: ZOIDownloader controlla una volta al giorno se c'è una versione nuova e, se confermi, si aggiorna e si riapre da solo (Impostazioni → Aggiornamenti). L'avviso compare anche nel popup dell'estensione, pure con l'installazione "Solo estensione".
 - Link che chiedono l'accesso: nel riquadro dei link copiati hanno un lucchetto arancione, i collegamenti "Attiva l'accesso" e (per TikTok e Instagram) "Apri in SnapTik / SnapInsta", e il pulsante "Metti in attesa".
@@ -41,6 +41,7 @@ Scarica solo contenuti che hai il diritto di salvare e rispetta il diritto d'aut
 - Account dei siti: prima di attivare un sito nelle Impostazioni dell'estensione compare un avviso da confermare (come vengono usati i cookie e il fatto che scaricare con il proprio account può essere contrario alle condizioni del sito).
 - Guida: come superare l'avviso "Windows ha protetto il PC".
 - Disinstallazione: se ZOIDownloader è aperto (anche nella tray) lo chiude prima, così non restano file da cancellare a mano. Alla fine propone di aprire Chrome per rimuovere anche l'estensione.
+- Guida: dopo un aggiornamento basta riavviare Chrome per aggiornare anche l'estensione.
 
 ### 2.4 (2.4.0)
 
